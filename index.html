@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Yukii ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+
+.page{
+display:none;
+height:100vh;
+width:100%;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+color:white;
+animation:fade 1s;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+font-size:2.2rem;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.1rem;
+max-width:800px;
+line-height:1.8;
+}
+
+button{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4081;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.cake{
+font-size:100px;
+cursor:pointer;
+transition:.5s;
+}
+
+.cake:hover{
+transform:scale(1.2);
+}
+
+.hidden{
+display:none;
+}
+
+.final{
+font-size:2rem;
+color:yellow;
+animation:glow 1s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px white;}
+to{text-shadow:0 0 25px yellow;}
+}
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+<h1>Welcome Yukii ❤️</h1>
+<p>
+Today is your special day.<br>
+I made this little surprise for you.<br>
+I hope it brings a smile to your face.<br>
+May your birthday be full of happiness.<br>
+Stay happy and enjoy your day always.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+<h1>Memories 🌸</h1>
+<p>
+Dear Yukii 🌸<br><br>
+Some memories stay in the heart forever.<br>
+Your smile and nature make every moment brighter.<br>
+Today we celebrate those beautiful memories.<br>
+And look forward to many more.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+<h1>Birthday Wish ❤️</h1>
+<p>
+Happy Birthday Yukii ❤️<br><br>
+Wishing you a day filled with happiness, love, and countless beautiful moments. 
+May this special day bring a bright smile to your face and fill your heart with joy. 
+You deserve all the success and happiness in the world because you are truly special. 
+May all your dreams come true and may this new year of your life bring endless blessings. 
+Stay happy, keep smiling, and enjoy every moment of your beautiful day.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="page4">
+<h1>Cut The Cake 🎂</h1>
+<p>
+Yukii 🎂<br><br>
+It’s time to cut your birthday cake.<br>
+Make a wish before you click.<br>
+May all your dreams come true today.
+</p>
+<div class="cake" onclick="cutCake()">🎂</div>
+<p id="cakeMsg" class="hidden final">Cake Cut Successfully 🎉</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 5 -->
+<div class="page" id="page5">
+<h1>Final Surprise 🎁</h1>
+<p>
+This little surprise is my final birthday gift for you, made specially to make your day even more memorable. Even though I have already given you all your gifts, this one comes straight from my heart and carries all my best wishes for you. I just wanted to make your birthday a little more special and bring a smile to your face. You truly deserve all the happiness, success, and beautiful moments in life. May your days always be filled with joy, laughter, and endless blessings. Once again, Happy Birthday Yukii, keep smiling and enjoy every beautiful moment of your special day.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 6 -->
+<div class="page" id="page6">
+<h1>Happy Birthday Yukii ❤️🎉</h1>
+<p class="final">You Are Special ✨</p>
+<p>Have the most beautiful birthday ever 🎂</p>
+</div>
+
+<script>
+let currentPage=1;
+
+function nextPage(){
+document.getElementById("page"+currentPage).classList.remove("active");
+currentPage++;
+document.getElementById("page"+currentPage).classList.add("active");
+}
+
+function cutCake(){
+document.getElementById("cakeMsg").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
